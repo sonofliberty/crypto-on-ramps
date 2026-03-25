@@ -43,5 +43,14 @@
     "logoUrl":"https://localcryptos.com/images/favicon.png",
     "siteUrl": "https://localcryptos.com",
     "hostname": "localcryptos.com"
+  },
+  {
+    "name": "BitcoinVN",
+    "description": "Non-custodial instant exchange for VND with 103+ assets",
+    "fees": "from 1%",
+    "region": "Vietnam",
+    "logoUrl":"https://bitcoinvn.io/favicon.ico",
+    "siteUrl": "https://bitcoinvn.io",
+    "hostname": "bitcoinvn.io"
   }
 ]
